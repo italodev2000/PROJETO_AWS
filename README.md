@@ -47,7 +47,7 @@ Como projetar uma arquitetura em nuvem capaz de ingerir, armazenar, processar e 
 
 A arquitetura proposta utiliza serviços gerenciados da AWS para construir uma plataforma IoT serverless e escalável. O fluxo de dados segue o padrão: **Ingestão → Processamento → Armazenamento → Visualização/Alerta**.
 
-![Diagrama de Arquitetura AWS](diagramas/arquitetura-aws.png)
+![Diagrama de Arquitetura AWS](UML/diagrama_aws_av2.png)
 
 ### 2.1 Fluxo de Dados Detalhado
 1. **Coleta:** Sensores publicam telemetria no AWS IoT Core via MQTT sobre TLS (porta 8883).
