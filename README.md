@@ -101,7 +101,7 @@ A arquitetura proposta utiliza serviços gerenciados da AWS para construir uma p
 
 ## 4. Comparativo Técnico: Data Center Local vs. AWS
 
-O comparativo detalhado está disponível em **[docs/comparativo-datacenter.md](docs/comparativo-datacenter.md)**.
+O comparativo detalhado está disponível em **[docs/comparativo-datacenter.md](docs/ComparativoTécnico-DataCenterLocalvs.NuvemAWS.md)**.
 
 | Critério | Data Center Local | AWS Cloud | Vantagem |
 | :--- | :--- | :--- | :---: |
