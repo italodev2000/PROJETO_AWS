@@ -156,5 +156,10 @@ O comparativo detalhado está disponível em **[docs/comparativo-datacenter.md](
 | **CloudWatch** | ~$5 | Logs e métricas |
 | **Total estimado** | **~$39/mês** | — |
 
+## 7. Estrutura do Repositório e Gestão (Trello)
+
+📋 Quadro Trello da Equipe: https://trello.com/b/R1IncCxo/projetotccaws
+
+
 
 
