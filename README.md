@@ -156,9 +156,9 @@ O comparativo detalhado está disponível em **[docs/comparativo-datacenter.md](
 | **CloudWatch** | ~$5 | Logs e métricas |
 | **Total estimado** | **~$39/mês** | — |
 
-## 7. Estrutura do Repositório e Gestão (Trello)
+## 7. Apresentação e Gestão (Trello , PDF)
 
-📋 Quadro Trello da Equipe: https://trello.com/b/R1IncCxo/projetotccaws
+*📋 **Quadro Trello da Equipe:** **[![Quadro Trello da Equipe](Trello/Trello.png)](https://trello.com/b/R1IncCxo/projetotccaws)**
 
 * 📊 **Apresentação de Slides:** **[Visualizar Slides da Apresentação (PDF)](Apresentacao/Projeto%20AV2%20%E2%80%94%20Cloud%20Solution%20Challenge.pdf)**
 
