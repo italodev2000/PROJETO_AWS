@@ -162,9 +162,7 @@ O comparativo detalhado está disponível em **[docs/comparativo-datacenter.md](
 
 **[![Quadro Trello da Equipe](Trello/Trello.png)](https://trello.com/b/R1IncCxo/projetotccaws)**
 
-* 📊 **Apresentação de Slides:** 
-
-**[![Visualizar Slides da Apresentação (PDF)](Apresentacao/Projeto%20AV2%20%E2%80%94%20Cloud%20Solution%20Challenge.pdf)**
+* 📊 **Apresentação de Slides:** **[Visualizar Slides da Apresentação (PDF)](Apresentacao/Projeto%20AV2%20%E2%80%94%20Cloud%20Solution%20Challenge.pdf)**
 
 
 
